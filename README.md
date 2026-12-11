@@ -46,6 +46,4 @@ The project may use the following components:
 - **Python:** Processes frequency measurements and controls the system.
 - **Electronic connections:** Connect the sensors, motors and processing unit.
 
-## Installation and Setup
 
-1. Connect the
